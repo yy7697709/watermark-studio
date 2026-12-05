@@ -1,0 +1,29 @@
+# outputs
+成品/
+out/
+*.pdf
+
+# local state
+*.cfg.json
+inbox/*.html
+inbox/*.pdf
+
+# personal builds / notes - keep out of the repo
+watermark-lite.ps1
+watermark-lite.bat
+简版.bat
+预览_*.png
+docs/screenshot-lite.png
+交接文档_水印方案.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+预览_*.png
